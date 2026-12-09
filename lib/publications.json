@@ -26,7 +26,9 @@
       "3D Object Detection",
       "Domain Generalization"
     ],
-    "links": {},
+    "links": {
+      "pdf": "https://ieeexplore.ieee.org/document/11830316"
+    },
     "image": "/research/cmdg.png",
     "imageSource": "https://hpi-lab.org/assets/img/publication_preview/cmdg_2026.png"
   },
